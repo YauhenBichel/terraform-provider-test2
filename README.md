@@ -29,7 +29,7 @@ $ go install .
     │ Warning: Provider development overrides are in effect
 │ 
 │ The following provider development overrides are set in the CLI configuration:
-│  - hashicorp.com/edu/hashicups in /Users/yauhenbichel/go/bin
+│  - hashicorp.com/edu/hashicups in ~/go/bin
 │ 
 │ The behavior may therefore not match any released version of the provider and applying changes may cause the state to become
 │ incompatible with published releases.
@@ -47,7 +47,7 @@ terraform plan
 │ Warning: Provider development overrides are in effect
 │ 
 │ The following provider development overrides are set in the CLI configuration:
-│  - hashicorp.com/edu/hashicups in /Users/yauhenbichel/go/bin
+│  - hashicorp.com/edu/hashicups in ~/go/bin
 │ 
 │ The behavior may therefore not match any released version of the provider and applying changes may cause the state to become
 │ incompatible with published releases.
@@ -202,7 +202,7 @@ Changes to Outputs:
 - TF_LOG or TF_LOG_
 >TF_LOG=TRACE terraform plan
 >TF_LOG=TRACE TF_LOG_PATH=trace.txt terraform plan
-  2024-05-27T19:20:51.722+0100 [DEBUG] provider.terraform-provider-hashicups: Creating HashiCups client: @module=hashicups tf_provider_addr=hashicorp.com/edu/hashicups tf_req_id=7d48ea4a-ba06-53d7-35a9-287e4ef5436e tf_rpc=ConfigureProvider @caller=/Users/yauhenbichel/DevBox/terraform/terraform-provider-test2/internal/provider/provider.go:171 hashicups_host=http://localhost:19090 hashicups_password="***" hashicups_username=education timestamp="2024-05-27T19:20:51.721+0100"
+  2024-05-27T19:20:51.722+0100 [DEBUG] provider.terraform-provider-hashicups: Creating HashiCups client: @module=hashicups tf_provider_addr=hashicorp.com/edu/hashicups tf_req_id=7d48ea4a-ba06-53d7-35a9-287e4ef5436e tf_rpc=ConfigureProvider @caller=./internal/provider/provider.go:171 hashicups_host=http://localhost:19090 hashicups_password="***" hashicups_username=education timestamp="2024-05-27T19:20:51.721+0100"
 
 >TF_LOG=INFO terraform plan
 >TF_LOG_PROVIDER=INFO terraform plan
@@ -438,7 +438,7 @@ to-approve
 │ 
 │ The following provider development overrides
 │ are set in the CLI configuration:
-│  - hashicorp.com/edu/hashicups in /Users/yauhenbichel/go/bin
+│  - hashicorp.com/edu/hashicups in ~/go/bin
 │ 
 │ The behavior may therefore not match any
 │ released version of the provider and applying
@@ -672,7 +672,7 @@ terraform apply -auto-approve
 │ 
 │ The following provider development overrides
 │ are set in the CLI configuration:
-│  - hashicorp.com/edu/hashicups in /Users/yauhenbichel/go/bin
+│  - hashicorp.com/edu/hashicups in ~/go/bin
 │ 
 │ The behavior may therefore not match any
 │ released version of the provider and applying
